@@ -6,6 +6,7 @@ import Scanner from './components/Scanner';
 import Inventory from './components/Inventory';
 import TransactionHistory from './components/TransactionHistory';
 import MissingCards from './components/MissingCards';
+import PackStore from './components/PackStore';
 function App() {
   return (
     <LanguageProvider>
@@ -16,6 +17,8 @@ function App() {
           <Navbar />
           
           <main className="p-4">
+            {/* tienda de sobres */}
+            <PackStore />
             {/* El área para escanear cartas */}
             <Scanner />
             
