@@ -1,6 +1,7 @@
 const express = require('express');
 const cors = require('cors');
 require('dotenv').config();
+console.log('Token cargado:', process.env.MP_ACCESS_TOKEN);
 const { MercadoPagoConfig, Preference } = require('mercadopago');
 
 const app = express();
@@ -35,6 +36,7 @@ app.post('/create-preference', async (req, res) => {
           failure: `${frontendUrl}/?payment_status=rejected`,
           pending: `${frontendUrl}/?payment_status=pending`,
         },
+        auto_return: 'approved',
       },
     });
 
